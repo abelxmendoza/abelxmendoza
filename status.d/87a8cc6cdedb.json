@@ -1,0 +1,152 @@
+{
+ "v": 2,
+ "schema_version": 2,
+ "updated": 1797706217,
+ "published_at": "2026-12-19T18:50:17Z",
+ "heartbeat_at": "2026-12-19T18:50:17Z",
+ "tracking_since": "2026-10-22",
+ "machine_reachable": true,
+ "human_active": false,
+ "agent_executing": true,
+ "agent_waiting": true,
+ "name": "abelxmendoza",
+ "tool": "muse",
+ "tools": [
+  {
+   "id": "muse",
+   "name": "Muse Code"
+  },
+  {
+   "id": "claude",
+   "name": "Claude"
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT"
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor"
+  }
+ ],
+ "verb": "Watching",
+ "title": "Vibe Coding",
+ "headline": "⚡ 1 agent working · 2 waiting",
+ "mood": "cooking",
+ "image": "https://raw.githubusercontent.com/abelxmendoza/discord-agent-presence/main/images/muse_cooking.jpg",
+ "agents": [
+  {
+   "tool": "muse",
+   "tool_name": "Muse Code",
+   "status": "busy",
+   "action": "⚡ working",
+   "project": null,
+   "model": null
+  },
+  {
+   "tool": "claude",
+   "tool_name": "Claude",
+   "status": "waiting",
+   "action": "⏳ waiting for me",
+   "project": "lorekeeper",
+   "model": "Opus 5.5"
+  },
+  {
+   "tool": "claude",
+   "tool_name": "Claude",
+   "status": "waiting",
+   "action": "⏳ waiting for me",
+   "project": "lorebook-landing",
+   "model": "Opus 5.5"
+  }
+ ],
+ "projects": [
+  {
+   "name": "lorekeeper",
+   "branch": "fix/swimlanes-arc-repair",
+   "added": 834,
+   "removed": 14,
+   "commits_today": 7,
+   "url": "https://github.com/abelxmendoza/Lore-Book",
+   "ci": "✅ CI green"
+  },
+  {
+   "name": "lorebook-landing",
+   "branch": "claude/project-thread-jkywd3",
+   "added": 5,
+   "removed": 5,
+   "commits_today": 7,
+   "url": "https://github.com/abelxmendoza/Lore-Book",
+   "ci": "❌ CI failing"
+  }
+ ],
+ "machines": [
+  {
+   "label": "MacBook Pro",
+   "icon": "💻",
+   "os": "macOS 27",
+   "agents": 3,
+   "id": "87a8cc6cdedb",
+   "last_seen_at": "2026-12-19T18:50:17Z"
+  }
+ ],
+ "today": {
+  "agent_seconds": 3912,
+  "commits": 14
+ },
+ "streak": 9,
+ "model": "Opus 5.5",
+ "last_active": "2026-12-19T18:50:17Z",
+ "highlights": [
+  {
+   "key": "streak",
+   "value": "9 days",
+   "label": "coding streak"
+  },
+  {
+   "key": "best_streak",
+   "value": "34 days",
+   "label": "best streak"
+  },
+  {
+   "key": "active_days",
+   "value": "167",
+   "label": "days coded"
+  },
+  {
+   "key": "week_hours",
+   "value": "9h",
+   "label": "coding this week"
+  },
+  {
+   "key": "week_commits",
+   "value": 39,
+   "label": "commits this week"
+  },
+  {
+   "key": "month_commits",
+   "value": 44,
+   "label": "commits, 30 days"
+  },
+  {
+   "key": "tests",
+   "value": "22",
+   "label": "tests passed, 30d"
+  },
+  {
+   "key": "top_project",
+   "value": "lorebook-landing",
+   "label": "top project, 7 days"
+  }
+ ],
+ "landing": "https://abelxmendoza.github.io/discord-agent-presence/",
+ "streak_source": "union",
+ "streak_days_total": 167,
+ "streak_provenance": {
+  "daemon:87a8cc6cdedb": 53,
+  "github": 20,
+  "local-git:87a8cc6cdedb": 114
+ },
+ "state": "vibe-coding",
+ "machine_id": "87a8cc6cdedb"
+}
