@@ -1,0 +1,105 @@
+{
+ "v": 2,
+ "schema_version": 2,
+ "updated": 1798308239,
+ "published_at": "2026-12-26T18:03:59Z",
+ "heartbeat_at": "2026-12-26T18:03:59Z",
+ "tracking_since": "2026-10-22",
+ "machine_reachable": true,
+ "human_active": false,
+ "agent_executing": true,
+ "agent_waiting": false,
+ "name": "abelxmendoza",
+ "tool": "muse",
+ "tools": [
+  {
+   "id": "muse",
+   "name": "Muse Code"
+  },
+  {
+   "id": "claude",
+   "name": "Claude"
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT"
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor"
+  }
+ ],
+ "verb": "Watching",
+ "title": "Vibe Coding",
+ "headline": "⚡ 1 agent working",
+ "mood": "cooking",
+ "image": null,
+ "agents": [
+  {
+   "tool": "muse",
+   "tool_name": "Muse Code",
+   "status": "busy",
+   "action": "⚡ working",
+   "project": null,
+   "model": null
+  }
+ ],
+ "projects": [],
+ "machines": [
+  {
+   "label": "MacBook Pro",
+   "icon": "💻",
+   "os": "macOS 27",
+   "agents": 1,
+   "id": "87a8cc6cdedb",
+   "last_seen_at": "2026-12-26T18:03:59Z"
+  }
+ ],
+ "today": {
+  "agent_seconds": 4480,
+  "commits": 0
+ },
+ "streak": 16,
+ "model": null,
+ "last_active": "2026-12-26T18:03:59Z",
+ "highlights": [
+  {
+   "key": "streak",
+   "value": "16 days",
+   "label": "coding streak"
+  },
+  {
+   "key": "best_streak",
+   "value": "34 days",
+   "label": "best streak"
+  },
+  {
+   "key": "active_days",
+   "value": "62",
+   "label": "days coded"
+  },
+  {
+   "key": "week_hours",
+   "value": "18h",
+   "label": "coding this week"
+  },
+  {
+   "key": "month_commits",
+   "value": 50,
+   "label": "commits, 30 days"
+  },
+  {
+   "key": "tests",
+   "value": "23",
+   "label": "tests passed, 30d"
+  }
+ ],
+ "landing": "https://abelxmendoza.github.io/discord-agent-presence/",
+ "streak_source": "union",
+ "streak_days_total": 62,
+ "streak_provenance": {
+  "daemon:87a8cc6cdedb": 60,
+  "github": 28
+ },
+ "state": "vibe-coding"
+}
